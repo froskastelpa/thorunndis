@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8e4dc"/>
+      <stop offset="1" stop-color="#c9c2b4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <circle cx="430" cy="400" r="190" fill="#8a9a8c" opacity="0.75"/>
+  <rect x="560" y="300" width="330" height="330" fill="#b5654a" opacity="0.7"/>
+  <text x="600" y="800" font-family="Georgia, serif" font-size="44" text-anchor="middle" fill="#4a463f">Dæmi um verk · Example work</text>
+</svg>

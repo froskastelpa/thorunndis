@@ -1,0 +1,27 @@
+{
+  "ui": {
+    "home": "Heim",
+    "works": "Verk",
+    "contact": "Hafa samband",
+    "exhibitions": "Sýningar",
+    "soloExhibitions": "Einkasýningar",
+    "groupExhibitions": "Samsýningar",
+    "searchArchive": "Leita...",
+    "year": "Ár",
+    "materials": "Efni",
+    "ownedBy": "Eigandi:",
+    "catalog": "Skráningarnúmer",
+    "alsoListedAs": "Einnig skráð sem:",
+    "viewCollectionsPage": "Skoða söfn",
+    "wip": "Í VINNSLU – Þessi vefur er í smíðum",
+    "home.intro": "Myndlistarmaður",
+    "home.viewWorks": "Skoða verk",
+    "contactPage.text": "Fyrirspurnir um verk, sýningar eða samstarf má senda í tölvupósti.",
+    "contactPage.email": "Netfang",
+    "exhibitionsPage.soloText": "Einkasýningar Þórunnar Dísar Halldórsdóttur.",
+    "exhibitionsPage.groupText": "Samsýningar sem Þórunn Dís Halldórsdóttir hefur tekið þátt í."
+  },
+  "footer": {
+    "contact": "Hafa samband"
+  }
+}

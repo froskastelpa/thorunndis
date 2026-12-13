@@ -1,0 +1,27 @@
+{
+  "ui": {
+    "home": "Home",
+    "works": "Works",
+    "contact": "Contact",
+    "exhibitions": "Exhibitions",
+    "soloExhibitions": "Solo Exhibitions",
+    "groupExhibitions": "Group Exhibitions",
+    "searchArchive": "Search...",
+    "year": "Year",
+    "materials": "Materials",
+    "ownedBy": "Owned by:",
+    "catalog": "Catalog",
+    "alsoListedAs": "Also listed as:",
+    "viewCollectionsPage": "View collections",
+    "wip": "WORK IN PROGRESS – This website is under construction",
+    "home.intro": "Visual artist",
+    "home.viewWorks": "View Works",
+    "contactPage.text": "For enquiries about works, exhibitions or collaboration, please send an email.",
+    "contactPage.email": "Email",
+    "exhibitionsPage.soloText": "Solo exhibitions by Þórunn Dís Halldórsdóttir.",
+    "exhibitionsPage.groupText": "Group exhibitions featuring work by Þórunn Dís Halldórsdóttir."
+  },
+  "footer": {
+    "contact": "Contact"
+  }
+}

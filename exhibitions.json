@@ -1,0 +1,26 @@
+{
+  "ui": {
+    "en": {
+      "soloExhibitions": "Solo Exhibitions",
+      "groupExhibitions": "Group Exhibitions",
+      "year": "Year",
+      "title": "Title",
+      "venue": "Venue",
+      "location": "Location",
+      "notes": "Notes",
+      "noExhibitions": "No exhibitions listed yet."
+    },
+    "is": {
+      "soloExhibitions": "Einkasýningar",
+      "groupExhibitions": "Samsýningar",
+      "year": "Ár",
+      "title": "Titill",
+      "venue": "Staður",
+      "location": "Staðsetning",
+      "notes": "Athugasemdir",
+      "noExhibitions": "Engar sýningar skráðar enn."
+    }
+  },
+  "solo": [],
+  "group": []
+}

@@ -1,0 +1,39 @@
+{
+  "works": [
+    {
+      "id": "daemi-verk-2026",
+      "title": {
+        "en": "Example work",
+        "is": "Dæmi um verk"
+      },
+      "year": "2026",
+      "dimensions": "100 x 75 cm",
+      "description": {
+        "en": "This is an example entry. Replace it with your first work (or ask Claude to do it).",
+        "is": "Þetta er dæmi um færslu. Skiptu henni út fyrir fyrsta verkið þitt (eða biddu Claude um að gera það)."
+      },
+      "images": [
+        {
+          "url": "images/daemi-verk-2026/medium/daemi-verk-2026-medium.svg",
+          "caption": {
+            "en": "Example image",
+            "is": "Dæmi um mynd"
+          },
+          "photographer": "",
+          "year": "2026"
+        }
+      ],
+      "medium": {
+        "en": ["painting"],
+        "is": ["málverk"]
+      },
+      "materials": {
+        "en": ["oil on canvas"],
+        "is": ["olía á striga"]
+      },
+      "category": ["painting"],
+      "tags": [],
+      "exhibitions": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<!-- nav.html -->
+<nav class="navbar">
+  <!-- Mobile Header -->
+  <div class="nav-header">
+    <div class="nav-brand">
+      <a href="index.html" class="brand-link">Þórunn Dís Halldórsdóttir</a>
+    </div>
+
+    <div class="nav-controls">
+      <!-- Language Toggle Button -->
+      <button class="language-toggle-btn" id="language-toggle-mobile">EN</button>
+
+      <!-- Mobile Search Toggle -->
+      <button class="search-toggle-btn" id="mobile-search-toggle">
+        🔍
+      </button>
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger-btn" id="hamburger-btn">
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Search (Hidden by default) -->
+  <div class="mobile-search" id="mobile-search">
+    <div class="search-input-wrapper">
+      <input type="text" id="global-search-mobile" placeholder="Search..." data-i18n-placeholder="searchArchive" />
+    </div>
+    <div id="search-results-mobile" class="search-dropdown"></div>
+  </div>
+
+  <!-- Desktop Search (visible on larger screens) -->
+  <div class="desktop-search">
+    <div class="search-input-wrapper">
+      <input type="text" id="global-search-desktop" placeholder="Search..." data-i18n-placeholder="searchArchive" />
+      <span class="search-icon">🔍</span>
+    </div>
+    <div id="search-results-desktop" class="search-dropdown"></div>
+  </div>
+
+  <!-- Desktop Language Toggle -->
+  <div class="desktop-language-selector">
+    <button class="language-toggle-btn" id="language-toggle-desktop">EN</button>
+  </div>
+
+  <!-- Navigation Menu -->
+  <div class="nav-menu" id="nav-menu">
+    <ul class="menu">
+      <li><a href="index.html" data-i18n="home">Home</a></li>
+      <li><a href="works.html" data-i18n="works">Works</a></li>
+
+      <!-- Exhibitions Section -->
+      <li class="menu-section">
+        <h3 data-i18n="exhibitions">Exhibitions</h3>
+        <ul class="section-links">
+          <li><a href="exhibitions-solo.html" data-i18n="soloExhibitions">Solo Exhibitions</a></li>
+          <li><a href="exhibitions-group.html" data-i18n="groupExhibitions">Group Exhibitions</a></li>
+        </ul>
+      </li>
+
+      <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
