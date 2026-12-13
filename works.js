@@ -10,7 +10,7 @@ class WorksManager {
     };
     this.filterPanelOpen = false;
     this.tagCategories = null;
-    this.categories = ['sculpture', 'sound', 'painting', 'print', 'book', 'performance', 'video', 'installation', 'stage'];
+    this.categories = ['sculpture', 'sound', 'painting', 'drawing', 'print', 'book', 'performance', 'video', 'installation', 'stage'];
     this.tagTranslations = {
       animals: 'dýr', camouflage: 'dulbúningur', childhood: 'æska', collaboration: 'samstarf',
       death: 'dauði', dreams: 'draumar', fluxus: 'fluxus', folklore: 'þjóðsögur',
@@ -369,12 +369,12 @@ class WorksManager {
     const lang = this.getCurrentLanguage();
     const labels = {
       en: {
-        sculpture: 'Sculpture', sound: 'Sound', painting: 'Painting', print: 'Print',
+        sculpture: 'Sculpture', sound: 'Sound', painting: 'Painting', drawing: 'Drawings', print: 'Print',
         book: 'Book', performance: 'Performance', video: 'Video',
         installation: 'Installation', stage: 'Stage'
       },
       is: {
-        sculpture: 'Skúlptúr', sound: 'Hljóð', painting: 'Málverk', print: 'Prent',
+        sculpture: 'Skúlptúr', sound: 'Hljóð', painting: 'Málverk', drawing: 'Teikningar', print: 'Prent',
         book: 'Bók', performance: 'Gjörningur', video: 'Vídeó',
         installation: 'Innsetning', stage: 'Sviðslist'
       }

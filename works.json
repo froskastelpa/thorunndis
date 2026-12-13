@@ -1,37 +1,47 @@
 {
   "works": [
     {
-      "id": "daemi-verk-2026",
+      "id": "teikning-2020",
       "title": {
-        "en": "Example work",
-        "is": "Dæmi um verk"
+        "en": "Untitled",
+        "is": "Untitled"
       },
-      "year": "2026",
-      "dimensions": "100 x 75 cm",
+      "year": "2020",
+      "dimensions": "",
       "description": {
-        "en": "This is an example entry. Replace it with your first work (or ask Claude to do it).",
-        "is": "Þetta er dæmi um færslu. Skiptu henni út fyrir fyrsta verkið þitt (eða biddu Claude um að gera það)."
+        "en": "",
+        "is": ""
       },
       "images": [
         {
-          "url": "images/daemi-verk-2026/medium/daemi-verk-2026-medium.svg",
+          "url": "images/teikning-2020/medium/teikning-2020-01.jpg",
           "caption": {
-            "en": "Example image",
-            "is": "Dæmi um mynd"
+            "en": "",
+            "is": ""
           },
           "photographer": "",
-          "year": "2026"
+          "year": "2020"
         }
       ],
       "medium": {
-        "en": ["painting"],
-        "is": ["málverk"]
+        "en": [
+          "drawing"
+        ],
+        "is": [
+          "teikning"
+        ]
       },
       "materials": {
-        "en": ["oil on canvas"],
-        "is": ["olía á striga"]
+        "en": [
+          "pencil"
+        ],
+        "is": [
+          "blýantur"
+        ]
       },
-      "category": ["painting"],
+      "category": [
+        "drawing"
+      ],
       "tags": [],
       "exhibitions": []
     }
